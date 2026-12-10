@@ -1,10 +1,10 @@
-# ⚡ Energy Consumption Prediction
+# Energy Consumption Prediction
 
 This project predicts energy consumption using Machine Learning techniques.
 
 ---
 
-## 🔍 Features
+# Features
 - Ridge Regression & Random Forest models
 - Data preprocessing and visualization
 - Feature importance analysis
@@ -12,7 +12,7 @@ This project predicts energy consumption using Machine Learning techniques.
 
 ---
 
-## 📊 Dataset
+# ataset
 The dataset contains:
 - Temperature
 - Humidity
@@ -25,13 +25,13 @@ The dataset contains:
 
 ---
 
-## 🧠 Models Used
+##  Models Used
 - Ridge Regression
 - Random Forest
 
 ---
 
-## 📈 Evaluation Metrics
+# Evaluation Metrics
 - Mean Absolute Error (MAE)
 - Root Mean Squared Error (RMSE)
 - R² Score
@@ -39,7 +39,7 @@ The dataset contains:
 ---
 
 
-## 🚀 How to Run
+# How to Run
 
 1. Install dependencies:
 
@@ -54,18 +54,18 @@ streamlit run app.py
 ```
 ---
 
-## 👥 Team Members
+# Team Members
 - Harshada Gaonkar
 - Vedang Phadte
 
 ---
 
-## 📌 Output
+# Output
 The system predicts energy consumption based on user inputs through an interactive interface.
 
 ---
 
-## 💡 Future Scope
+# Future Scope
 - Use advanced models like XGBoost
 - Deploy as a web application
 - Integrate real-time data
