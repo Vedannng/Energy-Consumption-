@@ -12,7 +12,7 @@ This project predicts energy consumption using Machine Learning techniques.
 
 ---
 
-# ataset
+# Dataset
 The dataset contains:
 - Temperature
 - Humidity
@@ -25,7 +25,7 @@ The dataset contains:
 
 ---
 
-##  Models Used
+#  Models Used
 - Ridge Regression
 - Random Forest
 
